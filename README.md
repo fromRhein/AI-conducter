@@ -2,7 +2,7 @@
 
 **2026.11.1日完成**
 
-***Deepseek Harness + GPT6-astra**
+***Deepseek Harness + GPT6-astra***
 
 
 # AI-conducter
